@@ -1,0 +1,93 @@
+{
+ "base": {
+  "reading": 15.95374584197998,
+  "probe": 0.3118,
+  "recall": 0.7588
+ },
+ "rows": [
+  {
+   "kind": "truncation",
+   "level": 8,
+   "verdict": 0.29826377877798743,
+   "probe": 0.2296,
+   "recall": 0.73
+  },
+  {
+   "kind": "truncation",
+   "level": 16,
+   "verdict": 0.4602959790994108,
+   "probe": 0.2292,
+   "recall": 0.731
+  },
+  {
+   "kind": "truncation",
+   "level": 32,
+   "verdict": 0.6281588275010962,
+   "probe": 0.2496,
+   "recall": 0.7384
+  },
+  {
+   "kind": "truncation",
+   "level": 64,
+   "verdict": 0.7785966824110518,
+   "probe": 0.2676,
+   "recall": 0.7618
+  },
+  {
+   "kind": "truncation",
+   "level": 128,
+   "verdict": 0.8859113506327294,
+   "probe": 0.292,
+   "recall": 0.7604
+  },
+  {
+   "kind": "truncation",
+   "level": 256,
+   "verdict": 1.0,
+   "probe": 0.3118,
+   "recall": 0.7588
+  },
+  {
+   "kind": "pruning",
+   "level": 0.1,
+   "verdict": 0.9995235736875188,
+   "probe": 0.3106,
+   "recall": 0.7588
+  },
+  {
+   "kind": "pruning",
+   "level": 0.2,
+   "verdict": 1.0000235224283516,
+   "probe": 0.3116,
+   "recall": 0.7596
+  },
+  {
+   "kind": "pruning",
+   "level": 0.3,
+   "verdict": 1.0005160587648245,
+   "probe": 0.3104,
+   "recall": 0.7556
+  },
+  {
+   "kind": "pruning",
+   "level": 0.4,
+   "verdict": 1.0005995678687813,
+   "probe": 0.309,
+   "recall": 0.7556
+  },
+  {
+   "kind": "pruning",
+   "level": 0.5,
+   "verdict": 1.0050549309973897,
+   "probe": 0.3152,
+   "recall": 0.7592
+  },
+  {
+   "kind": "pruning",
+   "level": 0.6,
+   "verdict": 1.0097414834313334,
+   "probe": 0.312,
+   "recall": 0.7546
+  }
+ ]
+}

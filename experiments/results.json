@@ -1,0 +1,86 @@
+[
+ {
+  "case": "subspace m=2",
+  "n": 1000,
+  "MLE": 2.787,
+  "TwoNN": 2.032,
+  "LocalPCA": 2.0
+ },
+ {
+  "case": "subspace m=2",
+  "n": 4000,
+  "MLE": 2.836,
+  "TwoNN": 2.047,
+  "LocalPCA": 2.0
+ },
+ {
+  "case": "subspace m=5",
+  "n": 1000,
+  "MLE": 6.287,
+  "TwoNN": 4.493,
+  "LocalPCA": 4.892
+ },
+ {
+  "case": "subspace m=5",
+  "n": 4000,
+  "MLE": 6.615,
+  "TwoNN": 4.759,
+  "LocalPCA": 4.928
+ },
+ {
+  "case": "subspace m=10",
+  "n": 1000,
+  "MLE": 11.659,
+  "TwoNN": 8.826,
+  "LocalPCA": 8.288
+ },
+ {
+  "case": "subspace m=10",
+  "n": 4000,
+  "MLE": 12.114,
+  "TwoNN": 8.618,
+  "LocalPCA": 8.255
+ },
+ {
+  "case": "Cantor sigma=0.6309 L=8",
+  "n": 256,
+  "MLE": 1.075,
+  "TwoNN": 3.042,
+  "LocalPCA": 1.0
+ },
+ {
+  "case": "Cantor sigma=0.6309 L=10",
+  "n": 1024,
+  "MLE": 1.075,
+  "TwoNN": 3.059,
+  "LocalPCA": 1.0
+ },
+ {
+  "case": "Cantor sigma=0.6309 L=12",
+  "n": 4096,
+  "MLE": 1.075,
+  "TwoNN": 3.059,
+  "LocalPCA": 1.0
+ },
+ {
+  "case": "oscillating beta=0.25 L=8",
+  "n": 256,
+  "MLE": 1.408,
+  "TwoNN": 2.975,
+  "LocalPCA": 1.0
+ },
+ {
+  "case": "oscillating beta=0.25 L=10",
+  "n": 1024,
+  "MLE": 1.396,
+  "TwoNN": 2.875,
+  "LocalPCA": 1.0
+ },
+ {
+  "case": "oscillating beta=0.25 L=12",
+  "n": 4096,
+  "MLE": 1.353,
+  "TwoNN": 2.607,
+  "LocalPCA": 1.0
+ }
+]

@@ -1,0 +1,138 @@
+{
+ "0.0": {
+  "determined": 3.14029164261846,
+  "rows": [
+   {
+    "width": 2,
+    "kind": "principal",
+    "reading": 1.7717008590698242,
+    "recon": 0.8283293843269348,
+    "acc": 0.5755813953488372
+   },
+   {
+    "width": 2,
+    "kind": "random",
+    "reading": 2.099015395568589,
+    "recon": NaN,
+    "acc": 0.46511627906976744
+   },
+   {
+    "width": 2,
+    "kind": "learned",
+    "reading": 1.3958418369293213,
+    "recon": NaN,
+    "acc": 0.5697674418604651
+   },
+   {
+    "width": 5,
+    "kind": "principal",
+    "reading": 1.598792851084204,
+    "recon": 0.6427452564239502,
+    "acc": 0.9476744186046512
+   },
+   {
+    "width": 5,
+    "kind": "random",
+    "reading": 3.579837679862976,
+    "recon": NaN,
+    "acc": 0.6395348837209303
+   },
+   {
+    "width": 5,
+    "kind": "learned",
+    "reading": 1.5649877190589905,
+    "recon": NaN,
+    "acc": 0.8197674418604651
+   },
+   {
+    "width": 12,
+    "kind": "principal",
+    "reading": 1.5295027494430542,
+    "recon": 0.36231687664985657,
+    "acc": 0.9476744186046512
+   },
+   {
+    "width": 12,
+    "kind": "random",
+    "reading": 3.8444992303848267,
+    "recon": NaN,
+    "acc": 0.8546511627906976
+   },
+   {
+    "width": 12,
+    "kind": "learned",
+    "reading": 1.6436616778373718,
+    "recon": NaN,
+    "acc": 0.877906976744186
+   }
+  ]
+ },
+ "0.1": {
+  "determined": 14.48846435546875,
+  "rows": [
+   {
+    "width": 2,
+    "kind": "principal",
+    "reading": 1.7772163130671657,
+    "recon": 0.8891217112541199,
+    "acc": 0.5055555555555555
+   },
+   {
+    "width": 2,
+    "kind": "random",
+    "reading": 2.1104836096824933,
+    "recon": NaN,
+    "acc": 0.2222222222222222
+   },
+   {
+    "width": 2,
+    "kind": "learned",
+    "reading": 1.4752647991899752,
+    "recon": NaN,
+    "acc": 0.2388888888888889
+   },
+   {
+    "width": 5,
+    "kind": "principal",
+    "reading": 1.7602432370185852,
+    "recon": 0.7712106108665466,
+    "acc": 0.8555555555555555
+   },
+   {
+    "width": 5,
+    "kind": "random",
+    "reading": 4.712659492818656,
+    "recon": NaN,
+    "acc": 0.3388888888888889
+   },
+   {
+    "width": 5,
+    "kind": "learned",
+    "reading": 1.845684826374054,
+    "recon": NaN,
+    "acc": 0.5888888888888889
+   },
+   {
+    "width": 12,
+    "kind": "principal",
+    "reading": 2.202088769430124,
+    "recon": 0.5921323895454407,
+    "acc": 0.85
+   },
+   {
+    "width": 12,
+    "kind": "random",
+    "reading": 8.3352792263031,
+    "recon": NaN,
+    "acc": 0.5722222222222222
+   },
+   {
+    "width": 12,
+    "kind": "learned",
+    "reading": 2.1401636004447937,
+    "recon": NaN,
+    "acc": 0.7777777777777778
+   }
+  ]
+ }
+}
